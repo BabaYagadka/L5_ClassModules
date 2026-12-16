@@ -65,8 +65,6 @@ export default class Author {
         console.log("Продолжает писать:", this.isActive);
         console.log(this.#publicationStatus());
     }
-
-    // В JavaScript нельзя удалить чужие ссылки. Блокируем доступ через каждую из них.
     delete() {
         this._checkAccess();
         this.#deleted = true;
