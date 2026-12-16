@@ -2,7 +2,7 @@ import Poet from "./Poet.js";
 
 const poets = [
     new Poet("Мария Лесная", 3, true, "Пейзажная лирика"),
-    new Poet("Иван Ветров", 7, false, "Басня")
+    new Poet("Иван Воздухан", 7, false, "Вентилятор")
 ];
 
 for (const poet of poets) {
